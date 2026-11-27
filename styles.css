@@ -1,6 +1,10 @@
 body {
     background-color: #1d4ed8;
     font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+a {
+    color: #ffffff;
 }
 p {
     line-height: 1.6;
