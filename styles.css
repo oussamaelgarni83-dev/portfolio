@@ -1,15 +1,9 @@
 body {
-    background-color: #7ab3eb;
+    background-color: #1d4ed8;
     font-family: Arial, sans-serif;
 }
 p {
     line-height: 1.6;
-}
-main,
-section {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 20px;
 }
 body.dark-mode {
     background-color: #121212;
